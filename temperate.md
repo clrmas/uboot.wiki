@@ -8,4 +8,4 @@ so the lab is the point that with a special address.
 
 init the cpu and the sounding 
 something value is related with the hardware. eg. memory ,clock,(which use to be stack. this kind of functions are written in the borad.init 
-the final step is the movement of the binary code. 
+the final step is the movement of the binary code. jie.liuneusoft.co.jp
