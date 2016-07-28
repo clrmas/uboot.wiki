@@ -1,3 +1,4 @@
+C:\en_work\github\uboot\include\asm-generic\global_data.h
 
 #ifndef __ASSEMBLY__
 #include <linux/list.h>
