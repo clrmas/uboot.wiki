@@ -1,4 +1,5 @@
-C:\en_work\github\uboot\include\asm-generic\global_data.h
+"C:\en_work\github\uboot\include\asm-generic\global_data.h":https://github.com/clrmas/uboot/blob/master/include/asm-generic/global_data.h
+
 
 #ifndef __ASSEMBLY__
 #include <linux/list.h>
