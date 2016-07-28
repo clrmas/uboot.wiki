@@ -81,3 +81,10 @@ typedef struct global_data {
 	struct arch_global_data arch;	/* architecture-specific data */
 } gd_t;
 #endif
+
+#ifdef CONFIG_ARM64
+#define DECLARE_GLOBAL_DATA_PTR		register volatile gd_t *gd asm ("x18")
+#else
+#define DECLARE_GLOBAL_DATA_PTR		register volatile gd_t *gd asm ("r9")
+#endif
+#endif
